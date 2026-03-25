@@ -1,0 +1,68 @@
+# Obsidian 설정 (개인 설정은 제외)
+.obsidian/cache/
+.obsidian/plugins/*/
+.obsidian/*.json
+!.obsidian/core-plugins.json
+!.obsidian/community-plugins.json
+
+# 시스템 파일
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 임시 파일
+*.tmp
+*.temp
+*.bak
+*backup*
+
+# 운영체제
+$RECYCLE.BIN/
+.Spotlight-V100
+.Trashes
+
+# IDE 파일
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 빌드 파일
+node_modules/
+dist/
+build/
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 미디어 (선택사항: 용량 절감을 위해)
+# *.mp4
+# *.mov
+# *.avi
+
+# 개인 노트 (공개하지 않을 폴더)
+# Private/
+# Secret/
+
+# Obsidian 플러그인 개발 파일
+.obsidian/daily-notes.json
+.obsidian/appearance.json
+.obsidian/graph.json
+.obsidian/workspace.json
+.obsidian/note-composer.json
+
+# 캐시 파일
+*.cache
+.cache/
+
+# 로그 파일
+*.log
+logs/
+
+# 무제 파일 (임시)
+무제*.base
+무제*.canvas

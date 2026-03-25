@@ -1,0 +1,9 @@
+{
+  "accentColor": "",
+  "cssTheme": "Things",
+  "baseFontSize": 18,
+  "textFontFamily": "Franklin Gothic Book",
+  "enabledCssSnippets": [
+    "spacing-fix"
+  ]
+}
